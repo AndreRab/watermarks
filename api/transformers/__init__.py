@@ -3,6 +3,7 @@ from .base_watermark_transformer import BaseWaterMarkTransformer, DetectionResul
 from .gradcam_jnd_pee_watermark import GradCamJndPeeWatermarkTransformer
 from .gradcam_jnd_watermark import GradCAMJNDWatermarkTransformer
 from .llm_watermark import LLMWatermarkTransformer
+from .semantic_llm_watermark import SemanticLLMWatermarkTransformer
 from .stegastamp_watermark import StegaStampWatermarkTransformer
 
 __all__ = [
@@ -12,6 +13,7 @@ __all__ = [
     "GradCAMJNDWatermarkTransformer",
     "GradCamJndPeeWatermarkTransformer",
     "LLMWatermarkTransformer",
+    "SemanticLLMWatermarkTransformer",
     "StegaStampWatermarkTransformer",
 ]
 
