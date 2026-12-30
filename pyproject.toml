@@ -7,14 +7,17 @@ requires-python = ">=3.12"
 dependencies = [
     "accelerate==1.10.1",
     "diffusers==0.35.1",
+    "fastapi>=0.115",
     "huggingface-hub==0.34.4",
     "matplotlib>=3.11.2",
     "numpy>=1.24",
     "pandas>=3.1.1",
     "pillow>=10,<12",
+    "python-multipart>=0.0.18",
     "safetensors==0.6.2",
     "scipy>=1.11",
     "torch>=2.0",
     "tqdm>=4.66",
     "transformers==4.51.3",
+    "uvicorn>=0.30",
 ]
